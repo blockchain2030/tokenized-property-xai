@@ -1,9 +1,5 @@
 # Multimodal fusion and explainability on a synthetic tokenized-property benchmark
 
-Code, data and results for the manuscript *Evaluating Multimodal Fusion and Explainability for
-Tokenized Property Investment Decisions on a Synthetic Benchmark* (IAENG International Journal of
-Computer Science, manuscript IJCS_260614Xs).
-
 Every number in `results/` and every figure in `figures/` is produced by the scripts in
 `experiments/`, run on the workbook in `data/`.
 
