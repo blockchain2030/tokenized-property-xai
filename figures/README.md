@@ -1,12 +1,13 @@
-# Manuscript Figures
+# Figures
 
-This folder contains six manuscript-aligned figures:
+`experiments/make_figures.py` generates these figures from `results/`. They are 600 dpi,
+single-column width.
 
-1. `figure_1_system_architecture.png` — proposed multimodal architecture.
-2. `figure_2_data_pipeline.png` — end-to-end data processing pipeline.
-3. `figure_3_shap_summary.png` — SHAP feature importance for investment suitability.
-4. `figure_4_lime_explanation.png` — LIME-style textual explanation for one investment case.
-5. `figure_5_gradcam_heatmap.png` — Grad-CAM-style property image heatmap.
-6. `figure_6_graph_attention_visualization.png` — graph-attention wallet network visualization.
-
-Figures 3–6 are manuscript-aligned validation figures. Regenerate them from real experimental artifacts when the full private multimodal dataset is released.
+| File | Manuscript figure |
+|------|-------------------|
+| `fig1_framework.png` | Fig. 1: framework and evaluation pipeline |
+| `fig2_fold_auc.png` | Fig. 2: ROC-AUC of each model on the 25 test folds |
+| `fig3_ablation.png` | Fig. 3: leave-one-modality-out ablation |
+| `fig4_shap.png` | Fig. 4: global SHAP importance, logistic regression vs. the proposed model |
+| `fig5_faithfulness.png` | Fig. 5: deletion and insertion curves |
+| `fig6_modality_importance.png` | Fig. 6: attention weights vs. SHAP share vs. ablation |

@@ -1,0 +1,14 @@
+{
+  "proposed_explainer_seed_instance_rho": 0.8295792935792937,
+  "proposed_explainer_seed_top5_jaccard": 0.7485714285714286,
+  "lr_explainer_seed_instance_rho": 0.9689455169455172,
+  "proposed_retrain_global_rho": 0.2973487773487774,
+  "proposed_retrain_global_rho_min": -0.03294723294723295,
+  "proposed_vs_lr_global_rho": 0.24144144144144145,
+  "attention_received_num": 0.24125559628009796,
+  "attention_received_txt": 0.2109108865261078,
+  "attention_received_img": 0.3217642605304718,
+  "attention_received_bc": 0.2260691374540329,
+  "proposed_params": 1529.0,
+  "proposed_cpu_latency_ms": 0.44617115999972157
+}

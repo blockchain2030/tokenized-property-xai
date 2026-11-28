@@ -1,0 +1,5 @@
+model,order,deletion_auc,insertion_auc
+Self-attention fusion (proposed),SHAP,0.8899312615394592,0.9072901606559753
+Self-attention fusion (proposed),Random (mean of 5),0.8947921991348267,0.8941707611083984
+Early fusion: logistic regression,SHAP,0.8481707549105035,0.9318104478222881
+Early fusion: logistic regression,Random (mean of 5),0.8723570027842491,0.8708623128699845
