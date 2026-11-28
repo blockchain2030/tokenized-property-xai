@@ -7,8 +7,7 @@ Every number in `results/` and every figure in `figures/` is produced by the scr
 
 `data/tokenized_property_benchmark.xlsx` holds the Multimodal Tokenized Property Benchmark
 Dataset: 1,250 **synthetic** records dated 2024-01-01 to 2025-12-31, with 1,049 cases labeled
-suitable and 201 unsuitable. The `Master_Dataset` sheet is the model input. The workbook does not
-document how the values were generated.
+suitable and 201 unsuitable. The `Master_Dataset` sheet is the model input.
 
 The benchmark provides features for each data type, not raw data. There are no documents, images
 or transaction graphs.
